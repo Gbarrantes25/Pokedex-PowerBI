@@ -1,0 +1,6369 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "fact_pokemon": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact pokemon": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "FactPokemon": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_form": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdForm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id form": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdForm": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "form": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id method": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id system": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id arrangement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id usage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "procedure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_dex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdDex"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id dex": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdDex": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdRegion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdRegion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "id location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "id province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "identification region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_evolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id evolution": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdEvolution": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "evolution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id advancement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "Id": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_type_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdType1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id type 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdType1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type 1": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification type 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identity type 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identifier type 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id category 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id genre 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id manner 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id variety 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "category 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "genre 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.id_type_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "IdType2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id type 2": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdType2": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification type 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identity type 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identifier type 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id category 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id genre 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id manner 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "id variety 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "category 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "genre 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.atk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Atk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atk": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Def"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "def": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.hp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Hp"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.sp_atk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Sp Atk"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sp atk": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.sp_def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Sp Def"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sp def": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "fact_pokemon.spd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "FactPokemon",
+			          "ConceptualProperty": "Spd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "spd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pokemon": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimPokemon"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim pokemon": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DimPokemon": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pokemon.id_dex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimPokemon",
+			          "ConceptualProperty": "IdDex"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id dex": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdDex": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pokemon.name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimPokemon",
+			          "ConceptualProperty": "Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "dim_pokemon.id_search": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimPokemon",
+			          "ConceptualProperty": "IdSearch"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id search": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdSearch": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification search": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity search": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier search": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential search": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id exploration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id examination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id pursuit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id hunt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "id quest": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim evolution": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DimEvolution": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "evolution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim advancement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "advancement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution.id_evolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "IdEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id evolution": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdEvolution": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "evolution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "id development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "id advancement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution.url_img_evolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "Url_ImgEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "url img evolution": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Url_ImgEvolution": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "evolution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "img evolution": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "website img evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "site img evolution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "url img development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "url img fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "url img growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "url img progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "url img advancement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "img development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "img fruition": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "img growth": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "Sprite": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution.id_dex": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "IdDex"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id dex": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdDex": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential dex": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution.name_evo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "NameEvo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "name evo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NameEvo": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "nickname evo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "title evo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "label evo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tag evo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Name": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "dim_evolution.url_type_1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "Url_Type1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "url type 1": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Url_Type1": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type 1": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "website type 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url category 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url genre 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url manner 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url variety 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "category 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "genre 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "variety 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "site type 1": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Type1": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_evolution.url_type_2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimEvolution",
+			          "ConceptualProperty": "Url_Type2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "url type 2": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Url_Type2": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type 2": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "website type 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url category 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url genre 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url manner 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "url variety 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "category 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "genre 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "manner 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "variety 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "site type 2": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Type2": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimTypePokemon"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim type pokemon": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DimTypePokemon": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dim category pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "dim genre pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "dim manner pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "dim variety pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "dim brand pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "dim class pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "dim kind pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "dim style pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "dim form pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "dim grouping pokemon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon.id_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimTypePokemon",
+			          "ConceptualProperty": "IdType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdType": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "id category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "identification type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon.type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimTypePokemon",
+			          "ConceptualProperty": "Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon.url_ig_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimTypePokemon",
+			          "ConceptualProperty": "Url_IgType"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "url ig type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Url_IgType": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "url ig category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "url ig genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "url ig manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "url ig variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "url ig brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "url ig class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "url ig kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "url ig style": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "url ig form": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "url ig grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "dim_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimRegion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "DimRegion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dim location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "dim province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "dim area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dim district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dim section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dim zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dim continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_region.id_region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimRegion",
+			          "ConceptualProperty": "IdRegion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "IdRegion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "id location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.833
+			          }
+			        },
+			        {
+			          "id province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "id area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "id continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "identification region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ]
+			    },
+			    "dim_region.region": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DimRegion",
+			          "ConceptualProperty": "Region"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "region": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "location": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.818
+			          }
+			        },
+			        {
+			          "province": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "section": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgPokemonMain": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgPokemonMain"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgPokemonMain": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgType1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgType1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgType1": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgType2": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgType2"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgType2": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__FilterSlicerForm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_FilterSlicerForm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_FilterSlicerForm": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__hp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_HP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_hp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__atk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ATK"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_atk": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_DEF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_def": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__sp_atk": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_SP ATK"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_sp atk": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__sp_def": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_SP DEF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_sp def": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__spd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_SPD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_spd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__totalstats": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_TOTALSTATS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_totalstats": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__statstitle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_statstitle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_statstitle": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__regiontext": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_regiontext"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_regiontext": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Region": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__backgroundcolorregion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_backgroundcolorregion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_backgroundcolorregion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__fontcolorregion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_fontcolorregion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_fontcolorregion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__abilitiestext": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_abilitiestext"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_abilitiestext": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__descriptiontext": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_descriptiontext"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_descriptiontext": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__weight": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_WEIGHT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_weight": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "_ heaviness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ weightiness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ bulk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ heft": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ encumbrance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "_ burden": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ load": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ credence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "_ substance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__size": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_SIZE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_size": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "_ extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ magnitude": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "_ scope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "_ volume": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "_ dimension": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ bulk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "_ range": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgEvolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgEvolution": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__FilterTableDetails": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_FilterTableDetails"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_FilterTableDetails": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__evolutiontitle": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_evolutiontitle"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_evolutiontitle": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgKeyStoneEvolution": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgKeyStoneEvolution"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgKeyStoneEvolution": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.entity__ImgkeyStoneMain": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Medidas",
+			          "ConceptualProperty": "_ImgkeyStoneMain"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_ImgkeyStoneMain": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_pokemon_has_medida_entity__weight": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__weight": {
+			          "Target": {
+			            "Entity": "medida.entity__weight"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__weight"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__weight"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__weight": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__weight": {
+			          "Target": {
+			            "Entity": "medida.entity__weight"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__weight"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__weight"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__descriptiontext": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__descriptiontext": {
+			          "Target": {
+			            "Entity": "medida.entity__descriptiontext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__descriptiontext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__descriptiontext"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__descriptiontext": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__descriptiontext": {
+			          "Target": {
+			            "Entity": "medida.entity__descriptiontext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__descriptiontext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__descriptiontext"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__abilitiestext": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__abilitiestext": {
+			          "Target": {
+			            "Entity": "medida.entity__abilitiestext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__abilitiestext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__abilitiestext"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__abilitiestext": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__abilitiestext": {
+			          "Target": {
+			            "Entity": "medida.entity__abilitiestext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__abilitiestext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__abilitiestext"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__fontcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__fontcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__fontcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__fontcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__fontcolorregion"
+			        }
+			      ]
+			    },
+			    "dim_region_has_medida_entity__fontcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "medida.entity__fontcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__fontcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__fontcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have__fontcolorregion"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__fontcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__fontcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__fontcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__fontcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__fontcolorregion"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__backgroundcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__backgroundcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__backgroundcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__backgroundcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__backgroundcolorregion"
+			        }
+			      ]
+			    },
+			    "dim_region_has_medida_entity__backgroundcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "medida.entity__backgroundcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__backgroundcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__backgroundcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have__backgroundcolorregion"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__backgroundcolorregion": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__backgroundcolorregion": {
+			          "Target": {
+			            "Entity": "medida.entity__backgroundcolorregion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__backgroundcolorregion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__backgroundcolorregion"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__regiontext": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__regiontext": {
+			          "Target": {
+			            "Entity": "medida.entity__regiontext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__regiontext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__regiontext"
+			        }
+			      ]
+			    },
+			    "dim_region_has_medida_entity__regiontext": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "medida.entity__regiontext": {
+			          "Target": {
+			            "Entity": "medida.entity__regiontext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__regiontext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have__regiontext"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__regiontext": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__regiontext": {
+			          "Target": {
+			            "Entity": "medida.entity__regiontext"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__regiontext"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__regiontext"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__statstitle": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__statstitle": {
+			          "Target": {
+			            "Entity": "medida.entity__statstitle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__statstitle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__statstitle"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__statstitle": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__statstitle": {
+			          "Target": {
+			            "Entity": "medida.entity__statstitle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__statstitle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__statstitle"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__totalstats": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__totalstats": {
+			          "Target": {
+			            "Entity": "medida.entity__totalstats"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__totalstats"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__totalstats"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__totalstats": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__totalstats": {
+			          "Target": {
+			            "Entity": "medida.entity__totalstats"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__totalstats"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__totalstats"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__spd": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__spd": {
+			          "Target": {
+			            "Entity": "medida.entity__spd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__spd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__spd"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__spd": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__spd": {
+			          "Target": {
+			            "Entity": "medida.entity__spd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__spd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__spd"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__sp_def": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__sp_def": {
+			          "Target": {
+			            "Entity": "medida.entity__sp_def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__sp_def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__sp_def"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__sp_def": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__sp_def": {
+			          "Target": {
+			            "Entity": "medida.entity__sp_def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__sp_def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__sp_def"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__sp_atk": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__sp_atk": {
+			          "Target": {
+			            "Entity": "medida.entity__sp_atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__sp_atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__sp_atk"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__sp_atk": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__sp_atk": {
+			          "Target": {
+			            "Entity": "medida.entity__sp_atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__sp_atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__sp_atk"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__def": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__def": {
+			          "Target": {
+			            "Entity": "medida.entity__def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__def"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__def": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__def": {
+			          "Target": {
+			            "Entity": "medida.entity__def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__def"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__atk": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__atk": {
+			          "Target": {
+			            "Entity": "medida.entity__atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__atk"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__atk": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__atk": {
+			          "Target": {
+			            "Entity": "medida.entity__atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__atk"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__hp": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__hp": {
+			          "Target": {
+			            "Entity": "medida.entity__hp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__hp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__hp"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__hp": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__hp": {
+			          "Target": {
+			            "Entity": "medida.entity__hp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__hp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__hp"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__FilterSlicerForm": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__FilterSlicerForm": {
+			          "Target": {
+			            "Entity": "medida.entity__FilterSlicerForm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__FilterSlicerForm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__FilterSlicerForm"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgType2": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType2": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgType2"
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon_has_medida_entity__ImgType2": {
+			      "Binding": {
+			        "ConceptualEntity": "DimTypePokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType2": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have__ImgType2"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgType2": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType2": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgType2"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgType1": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType1": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgType1"
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon_has_medida_entity__ImgType1": {
+			      "Binding": {
+			        "ConceptualEntity": "DimTypePokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType1": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have__ImgType1"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgType1": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgType1": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgType1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgType1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgType1"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgPokemonMain": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgPokemonMain": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgPokemonMain"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgPokemonMain"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgPokemonMain"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgPokemonMain": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgPokemonMain": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgPokemonMain"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgPokemonMain"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgPokemonMain"
+			        }
+			      ]
+			    },
+			    "dim_region_has_region": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "dim_region.region": {
+			          "Target": {
+			            "Entity": "dim_region.region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "dim_region.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have_regions"
+			        }
+			      ]
+			    },
+			    "dim_region_has_id_region": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "dim_region.id_region": {
+			          "Target": {
+			            "Entity": "dim_region.id_region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "dim_region.id_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have_id_regions"
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon_has_url_ig_type": {
+			      "Binding": {
+			        "ConceptualEntity": "DimTypePokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          }
+			        },
+			        "dim_type_pokemon.url_ig_type": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon.url_ig_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_type_pokemon.url_ig_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have_url_ig_types"
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon_has_type": {
+			      "Binding": {
+			        "ConceptualEntity": "DimTypePokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          }
+			        },
+			        "dim_type_pokemon.type": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon.type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_type_pokemon.type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have_types"
+			        }
+			      ]
+			    },
+			    "dim_type_pokemon_has_id_type": {
+			      "Binding": {
+			        "ConceptualEntity": "DimTypePokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          }
+			        },
+			        "dim_type_pokemon.id_type": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon.id_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_type_pokemon.id_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have_id_types"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_url_type_2": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.url_type_2": {
+			          "Target": {
+			            "Entity": "dim_evolution.url_type_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.url_type_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_url_type_2"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_url_type_1": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.url_type_1": {
+			          "Target": {
+			            "Entity": "dim_evolution.url_type_1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.url_type_1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_url_type_1"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_name_evo": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.name_evo": {
+			          "Target": {
+			            "Entity": "dim_evolution.name_evo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.name_evo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_name_evos"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Name": {
+			              "Role": "dim_evolution.name_evo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "name_evos_are_names_IDs_of_dim_evolutions"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_id_dex": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.id_dex": {
+			          "Target": {
+			            "Entity": "dim_evolution.id_dex"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.id_dex"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_id_dexes"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_url_img_evolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.url_img_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution.url_img_evolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.url_img_evolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_url_img_evolutions"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_id_evolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "dim_evolution.id_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution.id_evolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution.id_evolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_id_evolutions"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_id_search": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "dim_pokemon.id_search": {
+			          "Target": {
+			            "Entity": "dim_pokemon.id_search"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_pokemon.id_search"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have_id_searches"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_name": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "dim_pokemon.name": {
+			          "Target": {
+			            "Entity": "dim_pokemon.name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_pokemon.name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have_names"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Name": {
+			              "Role": "dim_pokemon.name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "names_are_names_IDs_of_dim_pokemons"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_id_dex": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "dim_pokemon.id_dex": {
+			          "Target": {
+			            "Entity": "dim_pokemon.id_dex"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_pokemon.id_dex"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have_id_dexes"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_spd": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.spd": {
+			          "Target": {
+			            "Entity": "fact_pokemon.spd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.spd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_spds"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_sp_def": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.sp_def": {
+			          "Target": {
+			            "Entity": "fact_pokemon.sp_def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.sp_def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_sp_defs"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_sp_atk": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.sp_atk": {
+			          "Target": {
+			            "Entity": "fact_pokemon.sp_atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.sp_atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_sp_atks"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_hp": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.hp": {
+			          "Target": {
+			            "Entity": "fact_pokemon.hp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.hp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_hp"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_def": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.def": {
+			          "Target": {
+			            "Entity": "fact_pokemon.def"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.def"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_defs"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_atk": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.atk": {
+			          "Target": {
+			            "Entity": "fact_pokemon.atk"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.atk"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_atks"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_ability": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.ability": {
+			          "Target": {
+			            "Entity": "fact_pokemon.ability"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.ability"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_abilities"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_id_type_2": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.id_type_2": {
+			          "Target": {
+			            "Entity": "fact_pokemon.id_type_2"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.id_type_2"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_id_type_2"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_weight": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.weight": {
+			          "Target": {
+			            "Entity": "fact_pokemon.weight"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.weight"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_weights"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Adjectives": [
+			              {
+			                "heavy": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "light": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "fact_pokemon.weight"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "weight_indicates_how_heavy_fact_pokemons_are"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_size": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.size": {
+			          "Target": {
+			            "Entity": "fact_pokemon.size"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.size"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_sizes"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_description": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.description": {
+			          "Target": {
+			            "Entity": "fact_pokemon.description"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.description"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_descriptions"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_url_img_pokemon_form": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.url_img_pokemon_form": {
+			          "Target": {
+			            "Entity": "fact_pokemon.url_img_pokemon_form"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.url_img_pokemon_form"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_url_img_pokemon_forms"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_form_pokemon": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.form_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon.form_pokemon"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.form_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_form_pokemons"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_id_form": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "fact_pokemon.id_form": {
+			          "Target": {
+			            "Entity": "fact_pokemon.id_form"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon.id_form"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_id_forms"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_in_dim_region": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_are_in_dim_regions"
+			        }
+			      ]
+			    },
+			    "dim_region_in_region": {
+			      "Binding": {
+			        "ConceptualEntity": "DimRegion"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        },
+			        "dim_region.region": {
+			          "Target": {
+			            "Entity": "dim_region.region"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_region.region"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_region.region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_are_in_regions"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__size": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__size": {
+			          "Target": {
+			            "Entity": "medida.entity__size"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__size"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__size"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__size": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__size": {
+			          "Target": {
+			            "Entity": "medida.entity__size"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__size"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__size"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_medida_entity__ImgEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "medida.entity__ImgEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have__ImgEvolution"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgEvolution"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgEvolution"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__FilterTableDetails": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__FilterTableDetails": {
+			          "Target": {
+			            "Entity": "medida.entity__FilterTableDetails"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__FilterTableDetails"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__FilterTableDetails"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__FilterTableDetails": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__FilterTableDetails": {
+			          "Target": {
+			            "Entity": "medida.entity__FilterTableDetails"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__FilterTableDetails"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__FilterTableDetails"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_medida_entity__evolutiontitle": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "medida.entity__evolutiontitle": {
+			          "Target": {
+			            "Entity": "medida.entity__evolutiontitle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__evolutiontitle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have__evolutiontitle"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__evolutiontitle": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__evolutiontitle": {
+			          "Target": {
+			            "Entity": "medida.entity__evolutiontitle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__evolutiontitle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__evolutiontitle"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__evolutiontitle": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__evolutiontitle": {
+			          "Target": {
+			            "Entity": "medida.entity__evolutiontitle"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__evolutiontitle"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__evolutiontitle"
+			        }
+			      ]
+			    },
+			    "dim_evolution_has_medida_entity__ImgKeyStoneEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimEvolution"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        },
+			        "medida.entity__ImgKeyStoneEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgKeyStoneEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgKeyStoneEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have__ImgKeyStoneEvolution"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgKeyStoneEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgKeyStoneEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgKeyStoneEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgKeyStoneEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgKeyStoneEvolution"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgKeyStoneEvolution": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgKeyStoneEvolution": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgKeyStoneEvolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgKeyStoneEvolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgKeyStoneEvolution"
+			        }
+			      ]
+			    },
+			    "dim_pokemon_has_medida_entity__ImgkeyStoneMain": {
+			      "Binding": {
+			        "ConceptualEntity": "DimPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgkeyStoneMain": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgkeyStoneMain"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgkeyStoneMain"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have__ImgkeyStoneMain"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_medida_entity__ImgkeyStoneMain": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "medida.entity__ImgkeyStoneMain": {
+			          "Target": {
+			            "Entity": "medida.entity__ImgkeyStoneMain"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "medida.entity__ImgkeyStoneMain"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have__ImgkeyStoneMain"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_dim_pokemon": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "dim_pokemon": {
+			          "Target": {
+			            "Entity": "dim_pokemon"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_dim_pokemons"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_pokemons_have_fact_pokemons"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_dim_type_pokemon": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "dim_type_pokemon": {
+			          "Target": {
+			            "Entity": "dim_type_pokemon"
+			          },
+			          "Nouns": [
+			            {
+			              "type 1": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_type_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_dim_type_pokemons"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_type_pokemon"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_type_pokemons_have_fact_pokemons"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_dim_region": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "dim_region": {
+			          "Target": {
+			            "Entity": "dim_region"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_region"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_dim_regions"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_region"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_regions_have_fact_pokemons"
+			        }
+			      ]
+			    },
+			    "fact_pokemon_has_dim_evolution": {
+			      "Binding": {
+			        "ConceptualEntity": "FactPokemon"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_pokemon": {
+			          "Target": {
+			            "Entity": "fact_pokemon"
+			          }
+			        },
+			        "dim_evolution": {
+			          "Target": {
+			            "Entity": "dim_evolution"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_pokemon"
+			            },
+			            "Object": {
+			              "Role": "dim_evolution"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_pokemons_have_dim_evolutions"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_evolution"
+			            },
+			            "Object": {
+			              "Role": "fact_pokemon"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_evolutions_have_fact_pokemons"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,127 @@
+table FactPokemon
+	lineageTag: 329cf7cd-7901-427b-8f9c-72ac65d9e110
+
+	column IdForm
+		dataType: string
+		lineageTag: 1d54710e-d1cb-4053-9d55-d4a8843fbae5
+		summarizeBy: none
+		sourceColumn: IdForm
+		sortByColumn: IdDex
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdDex
+		dataType: int64
+		formatString: 0
+		lineageTag: a24e936d-d36b-4538-806c-ce8894b239dd
+		summarizeBy: none
+		sourceColumn: IdDex
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdRegion
+		dataType: int64
+		formatString: 0
+		lineageTag: 0105bbc4-c079-42f1-9f0c-1a2bed617d77
+		summarizeBy: none
+		sourceColumn: IdRegion
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdEvolution
+		dataType: string
+		lineageTag: 22a35b73-933c-4eec-9598-bae9517cbc94
+		summarizeBy: none
+		sourceColumn: IdEvolution
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdType1
+		dataType: int64
+		formatString: 0
+		lineageTag: c800d877-79c1-4e94-8ef6-6bc52cf599e8
+		summarizeBy: none
+		sourceColumn: IdType1
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdType2
+		dataType: int64
+		formatString: 0
+		lineageTag: f2962e91-ab6f-4ce7-9030-ff0e5942ba55
+		summarizeBy: none
+		sourceColumn: IdType2
+
+		annotation SummarizationSetBy = User
+
+	column Atk
+		dataType: int64
+		formatString: 0
+		lineageTag: b8716197-1f7a-4b8e-a75f-b12ac784cd71
+		summarizeBy: none
+		sourceColumn: Atk
+
+		annotation SummarizationSetBy = User
+
+	column Def
+		dataType: int64
+		formatString: 0
+		lineageTag: fe50e48c-7375-4336-bd64-07070dcd010b
+		summarizeBy: none
+		sourceColumn: Def
+
+		annotation SummarizationSetBy = User
+
+	column Hp
+		dataType: int64
+		formatString: 0
+		lineageTag: 8783b00c-51b8-4af1-b460-1995ff8eaeaf
+		summarizeBy: none
+		sourceColumn: Hp
+
+		annotation SummarizationSetBy = User
+
+	column 'Sp Atk'
+		dataType: int64
+		formatString: 0
+		lineageTag: 16129c7c-09f1-490d-8a07-10a93c45815d
+		summarizeBy: none
+		sourceColumn: Sp Atk
+
+		annotation SummarizationSetBy = User
+
+	column 'Sp Def'
+		dataType: int64
+		formatString: 0
+		lineageTag: b2713b56-caea-436f-8cfc-4b800cbdf688
+		summarizeBy: none
+		sourceColumn: Sp Def
+
+		annotation SummarizationSetBy = User
+
+	column Spd
+		dataType: int64
+		formatString: 0
+		lineageTag: b3c0ad24-b111-477b-9ade-29e0ce8b67b2
+		summarizeBy: none
+		sourceColumn: Spd
+
+		annotation SummarizationSetBy = User
+
+	partition FactPokemon = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Data%20Source/FactPokemon.csv"),[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Otras columnas quitadas" = Table.SelectColumns(#"Encabezados promovidos",{"IdForm", "IdDex", "IdRegion", "IdEvolution", "IdType1", "IdType2", "Atk", "Def", "Hp", "Sp Atk", "Sp Def", "Spd"}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Otras columnas quitadas",{{"Atk", Int64.Type}, {"Def", Int64.Type}, {"Hp", Int64.Type}, {"Sp Atk", Int64.Type}, {"Sp Def", Int64.Type}, {"Spd", Int64.Type}, {"IdDex", Int64.Type}, {"IdRegion", Int64.Type}, {"IdType1", Int64.Type}, {"IdType2", Int64.Type}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

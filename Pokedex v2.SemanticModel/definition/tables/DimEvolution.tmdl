@@ -1,0 +1,72 @@
+table DimEvolution
+	lineageTag: ef538d36-55c8-41d3-b78b-b582220bc6b1
+
+	column IdEvolution
+		dataType: string
+		lineageTag: c556b0fc-59ee-4da5-8159-693b8aae9d17
+		summarizeBy: none
+		sourceColumn: IdEvolution
+		sortByColumn: IdDex
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column Url_ImgEvolution
+		dataType: string
+		lineageTag: a2c1c207-ee66-4df0-9d54-c98254f7775b
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Url_ImgEvolution
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdDex
+		dataType: int64
+		formatString: 0
+		lineageTag: c4a4d920-c5a5-4c04-86e7-c84ed6b866d9
+		summarizeBy: none
+		sourceColumn: IdDex
+
+		annotation SummarizationSetBy = Automatic
+
+	column NameEvo
+		dataType: string
+		lineageTag: e1097d13-269e-40dc-9006-adf4cd7cd9b0
+		summarizeBy: none
+		sourceColumn: NameEvo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Url_Type1
+		dataType: string
+		lineageTag: 88240711-4c5b-40d5-a75f-c17a12622d1b
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Url_Type1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Url_Type2
+		dataType: string
+		lineageTag: 7dd1b43d-42b7-4a9b-914a-b1c487358be9
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Url_Type2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimEvolution = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Data%20Source/DimEvolution.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"IdEvolution", type text}, {"Url_ImgEvolution", type text}, {"IdDex", Int64.Type}, {"NameEvo", type text}, {"Url_Type1", type text}, {"Url_Type2", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

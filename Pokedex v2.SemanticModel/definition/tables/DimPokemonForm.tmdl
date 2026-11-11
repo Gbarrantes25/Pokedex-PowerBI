@@ -1,0 +1,77 @@
+table DimPokemonForm
+	lineageTag: 61217bc0-be1b-4c16-a884-8b377ba59309
+
+	column IdForm
+		dataType: string
+		lineageTag: c528485e-3320-4be7-8602-908ebdfacf07
+		summarizeBy: none
+		sourceColumn: IdForm
+
+		annotation SummarizationSetBy = Automatic
+
+	column FormPokemon
+		dataType: string
+		lineageTag: e8a7b1f9-00f9-4614-a75d-5a867d0092b8
+		summarizeBy: none
+		sourceColumn: FormPokemon
+
+		annotation SummarizationSetBy = Automatic
+
+	column Url_ImgPokemonForm
+		dataType: string
+		lineageTag: 0d0933ac-99c2-4d56-9a69-f5d598269d86
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: Url_ImgPokemonForm
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 21798997-89e1-4cd0-8205-e300d576d895
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Size (cm)'
+		dataType: int64
+		formatString: 0
+		lineageTag: f590afab-6ed4-434b-b15d-e08f3bd1b924
+		summarizeBy: none
+		sourceColumn: Size (cm)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weight (kg)'
+		dataType: double
+		lineageTag: 3f931cd7-e6f6-4cc3-9d76-c7105bbf36e8
+		summarizeBy: none
+		sourceColumn: Weight (kg)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Ability
+		dataType: string
+		lineageTag: 216f1126-833a-4113-9597-b41e58a570ea
+		summarizeBy: none
+		sourceColumn: Ability
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimPokemonForm = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Data%20Source/DimPokemonForm.csv"),[Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"IdForm", type text}, {"FormPokemon", type text}, {"Url_ImgPokemonForm", type text}, {"Description", type text}, {"Size (cm)", Int64.Type}, {"Weight (kg)", type number}, {"Ability", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

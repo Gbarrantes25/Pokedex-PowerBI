@@ -1,0 +1,25 @@
+relationship AutoDetected_c7a96100-3745-42c1-9f42-22fa6c58a702
+	fromColumn: FactPokemon.IdDex
+	toColumn: DimPokemon.IdDex
+
+relationship AutoDetected_01c098d0-74d7-4f52-8911-0c8dd4ee5e77
+	fromColumn: FactPokemon.IdType1
+	toColumn: DimTypePokemon.IdType
+
+relationship AutoDetected_3d68bf96-4b81-4ca0-a0a9-6063147fa979
+	fromColumn: FactPokemon.IdRegion
+	toColumn: DimRegion.IdRegion
+
+relationship 82bb9124-50d1-57bb-4631-4986790aa943
+	fromColumn: FactPokemon.IdEvolution
+	toColumn: DimEvolution.IdEvolution
+
+relationship 30680e65-824b-3fff-4b6d-6d906f993d9b
+	isActive: false
+	fromColumn: FactPokemon.IdType2
+	toColumn: DimTypePokemon.IdType
+
+relationship AutoDetected_c07c172e-0cc5-4e11-ab41-8c16e2a8231d
+	fromColumn: FactPokemon.IdForm
+	toColumn: DimPokemonForm.IdForm
+

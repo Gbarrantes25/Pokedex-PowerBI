@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Pokedex v2"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "51e1899b-ee06-4210-af9e-fb7f5b2dd2e1"
+  }
+}

@@ -1,0 +1,45 @@
+table DimPokemon
+	lineageTag: 75aa9c65-9a37-4fe8-bbd2-d6d403c6b402
+
+	column IdDex
+		dataType: int64
+		formatString: 0
+		lineageTag: aabcb367-a49e-4f97-85ba-d5e2b6ed5200
+		summarizeBy: none
+		sourceColumn: IdDex
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 73fa403d-4578-463c-a9f2-a2da42194722
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column IdSearch
+		dataType: string
+		lineageTag: 9741428b-2586-4292-8527-4ece7298b7de
+		summarizeBy: none
+		sourceColumn: IdSearch
+		sortByColumn: IdDex
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimPokemon = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(Web.Contents("https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Data%20Source/DimPokemon.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"IdDex", Int64.Type}, {"Name", type text}, {"IdSearch", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegación
+

@@ -1,0 +1,24 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["FactPokemon","DimPokemon","DimEvolution","DimTypePokemon","DimRegion","Medidas","DimPokemonForm"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table FactPokemon
+ref table DimPokemon
+ref table DimEvolution
+ref table DimTypePokemon
+ref table DimRegion
+ref table Medidas
+ref table DimPokemonForm
+
+ref cultureInfo es-ES
+

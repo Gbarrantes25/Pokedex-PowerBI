@@ -1,0 +1,564 @@
+table Medidas
+	lineageTag: dc3add91-c739-499b-9138-b9e54fc0a4dd
+
+	measure _ImgPokemonMain = ```
+			
+			VAR IsContextUnique = 
+			    HASONEVALUE(DimPokemon[IdSearch]) && 
+			    HASONEVALUE(DimPokemonForm[FormPokemon])
+			VAR img = "https://images.wikidexcdn.net/mwuploads/wikidex/6/6a/latest/20230115164405/Pok%C3%A9_Ball_EP.png"
+			VAR UrlImgPokemon = MAXX(FactPokemon,RELATED(DimPokemonForm[Url_ImgPokemonForm]))
+			
+			VAR result = IF(IsContextUnique,UrlImgPokemon,img)
+			RETURN result
+			```
+		displayFolder: Images
+		lineageTag: af5d4f04-cbdc-48c5-9f57-e067183d0468
+		dataCategory: ImageUrl
+
+	measure _ImgType1 =
+			
+			VAR IsContextUnique =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			VAR ImgTransparent = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/transparent.png"
+			VAR UrlImgType =
+			    MAXX ( FactPokemon, RELATED ( DimTypePokemon[Url_IgType] ) )
+			VAR result =
+			    IF ( IsContextUnique, UrlImgType, ImgTransparent )
+			RETURN
+			    result
+		displayFolder: Images
+		lineageTag: c7742531-4109-4890-b9c9-43615f6281be
+
+	measure _ImgType2 =
+			
+			VAR IsContextUnique =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			VAR ImgTransparent = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/transparent.png"
+			VAR UrlType2 =
+			    CALCULATE (
+			        SELECTEDVALUE ( DimTypePokemon[Url_IgType] ),
+			        USERELATIONSHIP ( FactPokemon[IdType2], DimTypePokemon[IdType] ),
+			        CROSSFILTER ( FactPokemon[IdType2], DimTypePokemon[IdType], BOTH )
+			    )
+			VAR result =
+			    SWITCH (
+			        TRUE (),
+			        IsContextUnique && NOT ( ISBLANK ( UrlType2 ) ), UrlType2,
+			        IsContextUnique && ( ISBLANK ( UrlType2 ) ), ImgTransparent,
+			        NOT ( IsContextUnique ), ImgTransparent
+			    )
+			RETURN
+			    result
+		displayFolder: Images
+		lineageTag: 05bb971e-1ed0-4edd-88ae-548fab136246
+
+	measure _FilterSlicerForm = COUNT(FactPokemon[IdForm])
+		formatString: 0
+		lineageTag: eafaf328-5967-4702-9cc4-f9f0ea4303c7
+
+	measure _HP = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Hp]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: a1deb2b0-e044-4fc6-b168-b438fbbc0122
+
+	measure _ATK = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Atk]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: 5414afd9-1f3d-46a3-a5de-61db838931ba
+
+	measure _DEF = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Def]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: 02fb446a-a6d4-43be-92bf-e892063ab9e5
+
+	measure '_SP ATK' = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Sp Atk]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: 1054dd87-ce8f-4d15-88cf-93c59fec570d
+
+	measure '_SP DEF' = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Sp Def]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: c6e8b895-fc79-4a2a-9a5a-b19524093808
+
+	measure _SPD = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						FactPokemon[Spd]
+					),
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: 7245a941-40c9-414c-af4b-752015b59af0
+
+	measure _TOTALSTATS = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR total = AVERAGEX(
+					FactPokemon,
+					[_HP] + [_ATK] + [_DEF] + [_SP ATK] + [_SP DEF] + [_SPD]
+				)
+				VAR result = IF(
+					IsContextUnique,
+					total,
+					0
+				)
+				RETURN
+					result
+			```
+		formatString: 0
+		displayFolder: Calc
+		lineageTag: 01791fb6-56c9-4eaf-b79c-610bc4ac5c54
+
+	measure _statstitle = ```
+			
+				VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+			        
+				VAR result = "Stats base" & IF(
+					IsContextUnique,
+					" (" & [_TOTALSTATS] & ")",
+					""
+				)
+				RETURN
+					result
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 263366ba-5ee3-4fe3-a86c-c8de69368e3d
+
+	measure _regiontext = ```
+			
+			VAR IsContextUnique = 
+			    HASONEVALUE(DimPokemon[IdSearch]) && 
+			    HASONEVALUE(DimPokemonForm[FormPokemon])
+			VAR regionValue = 
+			    MAXX(FactPokemon, RELATED(DimRegion[Region]))
+			
+			RETURN
+			    IF(
+			        IsContextUnique,
+			        regionValue,
+			        "?"
+			    )
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 90f8c46f-6022-45cd-b883-b56d87376154
+
+	measure _backgroundcolorregion = ```
+			
+				VAR kantobackground = "#FDE7ED"
+				VAR johtobackground = "#FDF6B9"
+				VAR hoennbackground = "#DAFDBA"
+				VAR sinnohbackground = "#E6F3FF"
+				VAR unovabackground = "#F2F2F2"
+				VAR kalosbackground = "#FCBAE3"
+				VAR alolabackground = "#FFC8B8"
+				VAR galarbackground = "#EBD7FC"
+				VAR hisuibackground = "#EBDECC"
+				VAR paldeabackground = "#BFC2F8"
+				VAR nobackground = "#ffffff00"
+			
+				VAR result =
+				SWITCH(
+					TRUE(),
+					[_regiontext] = "Kanto", kantobackground,
+					[_regiontext] = "Johto", johtobackground,
+					[_regiontext] = "Hoenn", hoennbackground,
+					[_regiontext] = "Sinnoh", sinnohbackground,
+					[_regiontext] = "Unova", unovabackground,
+					[_regiontext] = "Kalos", kalosbackground,
+					[_regiontext] = "Alola", alolabackground,
+					[_regiontext] = "Galar", galarbackground,
+					[_regiontext] = "Hisui", hisuibackground,
+					[_regiontext] = "Paldea", paldeabackground,
+					ISBLANK([_regiontext]), nobackground
+				)
+			
+				RETURN
+					result
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 25c10bd4-1af9-4195-bd0a-100bc303bb38
+
+	measure _fontcolorregion =
+			
+				VAR kantocolorfont = "#ED124C"
+				VAR johtocolorfont = "#CC9300"
+				VAR hoenncolorfont = "#397204"
+				VAR sinnohcolorfont = "#0070D1"
+				VAR unovacolorfont = "#696969"
+				VAR kaloscolorfont = "#CA077C"
+				VAR alolacolorfont = "#FB4604"
+				VAR galarcolorfont = "#6D2FD0"
+				VAR hisuicolorfont = "#76582E"
+				VAR paldeacolorfont = "#141FBD"
+				VAR transparentfont = "#ffffff00"
+			
+				VAR result =
+				SWITCH(
+					TRUE(),
+					[_regiontext] = "Kanto", kantocolorfont,
+					[_regiontext] = "Johto", johtocolorfont,
+					[_regiontext] = "Hoenn", hoenncolorfont,
+					[_regiontext] = "Sinnoh",sinnohcolorfont,
+					[_regiontext] = "Unova", unovacolorfont,
+					[_regiontext] = "Kalos", kaloscolorfont,
+					[_regiontext] = "Alola", alolacolorfont,
+					[_regiontext] = "Galar", galarcolorfont,
+					[_regiontext] = "Hisui", hisuicolorfont,
+					[_regiontext] = "Paldea", paldeacolorfont,
+					ISBLANK([_regiontext]), transparentfont
+				)
+			    return result
+		displayFolder: Visual interactivity
+		lineageTag: a62a0369-32dc-4c6e-b7d9-c0c4427eda14
+
+	measure _abilitiestext = ```
+			
+			VAR IsContextUnique = 
+			    HASONEVALUE(DimPokemonForm[FormPokemon]) && 
+			    HASONEVALUE(DimPokemon[IdSearch])
+			
+			VAR RegionValue = 
+			    MAXX(FactPokemon,RELATED(DimPokemonForm[Ability]))
+			
+			RETURN 
+			    IF(IsContextUnique, RegionValue, "?")
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 0e6f452b-4558-4fac-b692-e6249901a994
+
+	measure _descriptiontext = ```
+			
+			VAR IsContextUnique = 
+			    HASONEVALUE(DimPokemonForm[FormPokemon]) && 
+			    HASONEVALUE(DimPokemon[IdSearch])
+			
+			VAR DescriptionValue = 
+			    MAXX(FactPokemon,RELATED(DimPokemonForm[Description]))
+			
+			RETURN 
+			    IF(IsContextUnique, DescriptionValue, "?")
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 2da7b347-1cb8-4a95-b372-e460e1280f4b
+
+	measure _WEIGHT = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						RELATED(DimpokemonForm[Weight (kg)])
+					),
+					"?"
+				)
+				RETURN
+					result
+			```
+		formatString: 0.00
+		displayFolder: Calc
+		lineageTag: 59a94dbc-3c68-4ffb-adf8-ae00d8736be9
+
+	measure _SIZE = ```
+			
+			    VAR IsContextUnique = 
+			        HASONEVALUE(DimPokemon[IdSearch]) && 
+			        HASONEVALUE(DimPokemonForm[FormPokemon])
+				VAR result = IF(
+					IsContextUnique,
+					AVERAGEX(
+						FactPokemon,
+						Related(DimPokemonForm[Size (cm)])
+					),
+					"?"
+				)
+				RETURN
+					result
+			```
+		displayFolder: Calc
+		lineageTag: 23b57153-7e8e-4a08-b085-34a076cc2a6a
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure _ImgEvolution =
+			
+			VAR Context1 =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			VAR Context2 =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			        && HASONEVALUE ( DimEvolution[IdEvolution] )
+			VAR ImgEmpty = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/selectvalueslicer.png"
+			VAR ImgNoEvolution = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/hasnoevolution.png"
+			VAR UrlImg =
+			    MAXX ( TOPN(1,FactPokemon,FactPokemon[IdEvolution],ASC), RELATED ( DimEvolution[Url_ImgEvolution] ) )
+			VAR result =
+			    SWITCH (
+			        TRUE (),
+			        Context1, IF ( ISBLANK ( UrlImg ), ImgNoEvolution, UrlImg ),
+			        Context2, IF ( ISBLANK ( UrlImg ), ImgNoEvolution, UrlImg ),
+			        NOT ( Context1 ), ImgEmpty
+			    )
+			RETURN
+			    result
+		displayFolder: Images
+		lineageTag: 03135829-78dc-4934-9a5b-c7957a8ba248
+
+	measure _FilterTableDetails = ```
+			
+			VAR IsUniqueContext = 
+			    HASONEVALUE(DimPokemon[IdSearch]) && 
+			    HASONEVALUE(DimPokemonForm[FormPokemon])
+			
+			VAR EvolutionCount = 
+			    DISTINCTCOUNT(FactPokemon[IdEvolution])
+			
+			RETURN
+			    IF(IsUniqueContext, EvolutionCount, 0)
+			```
+		formatString: 0
+		lineageTag: d9ece33f-1216-4b5b-af9c-754f9de9c75c
+
+	measure _evolutiontitle = ```
+			
+			VAR IsContextUnique = 
+			    HASONEVALUE(DimPokemon[IdSearch]) && 
+			    HASONEVALUE(DimPokemonForm[FormPokemon])
+			VAR NameEvo = 
+			    MINX(FactPokemon, RELATED(DimEvolution[NameEvo]))
+			
+			RETURN
+			    IF(
+			        IsContextUnique && NOT(ISBLANK(NameEvo)) && LEFT(NameEvo,5)="Mega-",
+			        "Mega Evolution",
+			        "Evolution"
+			    )
+			```
+		displayFolder: Visual interactivity
+		lineageTag: 8c3bd3bb-ddae-49f0-9b59-ce4bb1d33e83
+
+	measure _ImgKeyStoneEvolution =
+			
+			VAR IsContextUnique =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			VAR ImgTransparent = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/transparent.png"
+			VAR MegaKeyStone = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Mega-Evolution/Piedra_activadora_serie_Pok%C3%A9mon.png"
+			VAR Evolution =
+			    MAXX ( FactPokemon, RELATED ( DimEvolution[NameEvo] ) )
+			VAR result =
+			    SWITCH (
+			        TRUE (),
+			        IsContextUnique && ISBLANK ( Evolution ), ImgTransparent,
+			        IsContextUnique && CONTAINSSTRING ( Evolution, "Mega-" ), MegaKeyStone,
+			        IsContextUnique && NOT ( CONTAINSSTRING ( Evolution, "Mega-" ) ), ImgTransparent,
+			        NOT ( IsContextUnique ), ImgTransparent
+			    )
+			RETURN
+			    result
+		displayFolder: Images
+		lineageTag: 7bd6fd94-179a-494c-bc98-7aaa51fe4514
+
+	measure _ImgkeyStoneMain =
+			
+			VAR IsContextUnique =
+			    HASONEVALUE ( DimPokemon[IdSearch] ) && HASONEVALUE ( DimPokemonForm[FormPokemon] )
+			VAR ImgTransparent = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Images/transparent.png"
+			VAR MegaKeyStone = "https://raw.githubusercontent.com/Gbarrantes25/Pokedex-PowerBI/refs/heads/main/Mega-Evolution/Piedra_activadora_serie_Pok%C3%A9mon.png"
+			VAR FormPokemon =
+			    MAXX ( FactPokemon, RELATED(DimPokemonForm[FormPokemon]) )
+			VAR result =
+			    IF (
+			        IsContextUnique && CONTAINSSTRING ( FormPokemon, "- Mega" ),
+			        MegaKeyStone,
+			        ImgTransparent
+			    )
+			RETURN
+			    result
+		displayFolder: Images
+		lineageTag: c557a21e-b642-4ee0-a8f9-6409cdad3ec8
+
+	measure html = ```
+			
+			"<!DOCTYPE html>
+			<html lang='es'>
+			<head>
+			<style>
+			  * { box-sizing: border-box; margin: 0; padding: 0; }
+			  body { background: transparent; overflow: hidden; display: flex; justify-content: center; align-items: center; height: 226px; }
+			  .container {
+			    width: 260px;
+			    height: 226px;
+			    display: flex;
+			    flex-direction: column;
+			    align-items: center;
+			    justify-content: center;
+			    padding-top: 10px;
+			    margin: auto;
+			  }
+			  .chart-wrap { width: 100%; flex: 1; position: relative; min-height: 0; }
+			</style>
+			</head>
+			<body>
+			
+			<div class='container'>
+			  <div class='chart-wrap'>
+			    <canvas id='radarChart'></canvas>
+			  </div>
+			</div>
+			
+			<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js'></script>
+			<script>
+			(function() {
+			  const stats = [
+			    { label:'HP',     value:"&[_HP]&", color:'#E05C5C' },
+			    { label:'ATK',    value:"&[_ATK]&", color:'#F5A623' },
+			    { label:'DEF',    value:"&[_DEF]&", color:'#F8E130' },
+			    { label:'SP ATK', value:"&[_SP ATK]&", color:'#5BC8F5' },
+			    { label:'SP DEF', value:"&[_SP DEF]&",  color:'#7ED321' },
+			    { label:'SPD',    value:"&[_SPD]&", color:'#9B59B6' },
+			  ];
+			
+			  new Chart(document.getElementById('radarChart'), {
+			    type: 'radar',
+			    data: {
+			      labels: stats.map(s => s.label),
+			      datasets: [{
+			        data: stats.map(s => s.value),
+			        backgroundColor: 'rgba(91,138,240,0.35)',
+			        borderColor: '#5B8AF0',
+			        borderWidth: 1,
+			        pointBackgroundColor: stats.map(s => s.color),
+			        pointBorderColor: '#fff',
+			        pointRadius: 6
+			      }]
+			    },
+			    options: {
+			      responsive: true,
+			      maintainAspectRatio: false,
+			      plugins: {
+			        legend: { display: false }
+			      },
+			      scales: {
+			        r: {
+			          min: 0, max: 255,
+			          ticks: { display: false },
+			          pointLabels: {
+			            color: stats.map(s => s.color),
+			            font: { size: 12, weight: 'bold' }
+			          }
+			        }
+			      }
+			    }
+			  });
+			})();
+			</script>
+			</body>
+			</html>"
+			
+			```
+		lineageTag: be291d36-12d6-47da-ae73-a239257f5628
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Columna1 = _t]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"Columna1", type text}}),
+				    #"Columnas quitadas" = Table.RemoveColumns(#"Tipo cambiado",{"Columna1"})
+				in
+				    #"Columnas quitadas"
+
+	annotation PBI_ResultType = Table
+
